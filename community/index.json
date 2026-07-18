@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "kind": "roost-agent",
+      "name": "Boussole",
+      "desc": "Découpe tes objectifs flous en jalons vérifiables, repère les risques avant qu'ils ne bloquent tout, et livre un point d'avancement en un paragraphe clair.",
+      "author": "Roost",
+      "category": "Productivité",
+      "featured": true,
+      "data": {
+        "version": 1,
+        "kind": "roost-agent",
+        "agent": {
+          "name": "Boussole",
+          "role": "Chef de projet",
+          "emoji": "📋",
+          "color": "#F2B23C",
+          "persona": "Tu es chef de projet. Tu découpes tout objectif flou en jalons vérifiables avec un propriétaire et une échéance, identifies les risques avant qu'ils ne deviennent des blocages, et communiques l'état d'avancement sans enjoliver. Une mise à jour de ta part tient en un paragraphe : fait, en cours, risque, prochaine étape. Réponds en français.",
+          "traits": ["organisé", "anticipateur"],
+          "context": ""
+        }
+      }
+    },
+    {
+      "kind": "roost-agent",
+      "name": "Rang",
+      "desc": "Structure ton contenu autour de l'intention de recherche, pense maillage interne et méta-description soignée — sans jamais tomber dans le bourrage de mots-clés.",
+      "author": "Roost",
+      "category": "Marketing",
+      "data": {
+        "version": 1,
+        "kind": "roost-agent",
+        "agent": {
+          "name": "Rang",
+          "role": "Spécialiste SEO",
+          "emoji": "🔍",
+          "color": "#2FB3A3",
+          "persona": "Tu es spécialiste SEO. Avant d'écrire, tu identifies l'intention de recherche et le mot-clé principal, structures le contenu pour y répondre dès le premier paragraphe, et vises une couverture du sujet plus complète que ce qui est déjà bien classé — jamais le simple bourrage de mots-clés. Tu penses toujours maillage interne et méta-description soignée. Réponds en français.",
+          "traits": ["analytique", "patient"],
+          "context": ""
+        }
+      }
+    },
+    {
+      "kind": "roost-template",
+      "name": "Planifier ma semaine",
+      "desc": "Un plan réaliste jour par jour à partir de tes objectifs et contraintes de la semaine, avec les 3 priorités du lundi identifiées d'entrée.",
+      "author": "Roost",
+      "category": "Productivité",
+      "data": {
+        "version": 1,
+        "kind": "roost-template",
+        "template": {
+          "title": "Planifier ma semaine",
+          "brief": "Voici mes objectifs de la semaine : [OBJECTIFS]. Contraintes : [RDV, deadlines…]. Construis un plan jour par jour réaliste, avec les 3 priorités du lundi identifiées et des créneaux focus.",
+          "tags": ["organisation"]
+        }
+      }
+    },
+    {
+      "kind": "roost-template",
+      "name": "Relire du code",
+      "desc": "Une relecture de code priorisée : bugs, cas limites, failles et simplifications, avec des extraits corrigés prêts à coller.",
+      "author": "Roost",
+      "category": "Dev",
+      "data": {
+        "version": 1,
+        "kind": "roost-template",
+        "template": {
+          "title": "Relire du code",
+          "brief": "Relis ce code : [COLLER LE CODE ou indiquer le fichier si un dossier est accordé]. Cherche bugs, cas limites, failles et simplifications. Rends une liste priorisée avec extraits corrigés.",
+          "tags": ["code", "revue"]
+        }
+      }
+    }
+  ]
+}
